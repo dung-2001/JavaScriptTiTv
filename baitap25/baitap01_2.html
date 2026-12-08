@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+ <script lang="JavaScript">
+        function showTen(){
+            var name = document.getElementById("name")
+            var content = document.getElementById("content")
+            content.innerText = "Xin chào: " + name.value 
+          }
+    </script>
+<body>
+    Nhập tên: <input type="text" id="name" onkeyup="showTen()"/>
+    <div id="content">Xin chào: </div>
+</body>
+</html>

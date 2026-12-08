@@ -1,0 +1,12 @@
+
+// sync / async
+
+setTimeout(function () {
+    console.log(1)
+},1000);
+
+ console.log(1)
+
+console.log(2)
+
+
